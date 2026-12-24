@@ -30,11 +30,11 @@
     ]
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.7",
+    "@astrojs/sitemap": "^3.7.8",
     "@astrojs/vercel": "^11.0.22",
-    "@sentry/astro": "^11.24.0",
+    "@sentry/astro": "^11.27.0",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.14",
+    "astro": "^7.5.2",
     "tailwindcss": "^4.3.2"
   },
   "devDependencies": {
@@ -44,16 +44,16 @@
     "@playwright/test": "^1.64.1",
     "@vitest/coverage-v8": "^5.1.2",
     "checkly": "^9.5.0",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "eslint-plugin-astro": "^3.2.3",
     "happy-dom": "^21.0.4",
     "husky": "^9.1.7",
     "lint-staged": "^17.7.0",
-    "prettier": "^3.10.2",
+    "prettier": "^3.10.3",
     "prettier-plugin-astro": "^1.1.2",
     "sharp": "^0.35.6",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.75.0",
+    "typescript-eslint": "^8.76.0",
     "vitest": "^5.0.4",
     "yaml": "2.9.1"
   },
