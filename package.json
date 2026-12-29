@@ -32,9 +32,9 @@
   "dependencies": {
     "@astrojs/sitemap": "^3.7.8",
     "@astrojs/vercel": "^11.0.22",
-    "@sentry/astro": "^11.27.0",
+    "@sentry/astro": "^11.29.0",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.5.2",
+    "astro": "^7.5.3",
     "tailwindcss": "^4.3.2"
   },
   "devDependencies": {
@@ -48,12 +48,12 @@
     "eslint-plugin-astro": "^3.2.3",
     "happy-dom": "^21.0.4",
     "husky": "^9.1.7",
-    "lint-staged": "^17.7.0",
+    "lint-staged": "^17.7.1",
     "prettier": "^3.10.3",
     "prettier-plugin-astro": "^1.1.2",
     "sharp": "^0.35.6",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.76.0",
+    "typescript-eslint": "^8.77.0",
     "vitest": "^5.0.4",
     "yaml": "2.9.1"
   },
